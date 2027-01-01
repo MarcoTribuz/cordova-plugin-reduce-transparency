@@ -1,0 +1,21 @@
+{
+  "name": "cordova-plugin-reduce-transparency",
+  "version": "1.0.0",
+  "description": "Reports the iOS Reduce Transparency setting to the WebView",
+  "cordova": {
+    "id": "cordova-plugin-reduce-transparency",
+    "platforms": [
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarcoTribuz/cordova-plugin-reduce-transparency.git"
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-ios"
+  ],
+  "author": "Marco Tribuzio",
+  "license": "ISC"
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-reduce-transparency" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins">
+  <name>ReduceTransparency</name>
+
+  <!-- iOS only: Android bars are solid. -->
+  <platform name="ios">
+    <js-module src="www/reduceTransparency.js" name="ReduceTransparency">
+      <clobbers target="cordova.plugins.reduceTransparency" />
+    </js-module>
+    <config-file target="config.xml" parent="/*">
+      <feature name="ReduceTransparency">
+        <param name="ios-package" value="ReduceTransparency" />
+      </feature>
+    </config-file>
+    <source-file src="src/ios/ReduceTransparency.swift" />
+  </platform>
+</plugin>
